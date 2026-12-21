@@ -1,0 +1,19 @@
+CSV Dataset
+    ↓
+Python Data Cleaning
+    ↓
+Exploratory Data Analysis
+    ↓
+Feature Engineering
+    ↓
+Machine Learning
+    ↓
+Random Forest Model
+    ↓
+PostgreSQL Database
+    ↓
+Power BI Dashboard
+    ↓
+Streamlit Web Application
+    ↓
+Fraud Prediction
