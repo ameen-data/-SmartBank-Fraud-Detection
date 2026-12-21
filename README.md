@@ -123,7 +123,7 @@ The deployed application allows users to:
 
 ### Live Application
 
-[Click here to open SmartBank Fraud Detection](YOUR_STREAMLIT_APP_URL)
+[Click here to open SmartBank Fraud Detection](https://ihjczq6hwdh2wwpvs5awjh.streamlit.app/)
 
 Replace `YOUR_STREAMLIT_APP_URL` with your actual Streamlit Cloud URL.
 
